@@ -1,0 +1,9 @@
+autopilot in makefun nya, kalo ada yg baru, gas garap
+
+Build one Make.Fun entry for "Caught Red-Handed: The Guilty Cat": a program
+that outputs one funny image of a dramatically guilty cat sitting next to a
+freshly knocked-over coffee mug, pretending it had nothing to do with it.
+One huge readable gag — cat sitting unnaturally upright and innocent, huge
+side-eye, ears flat, one coffee-brown paw still raised, coffee puddle and
+paw-print trail leading straight to the cat, splash frozen mid-air. Bold
+flat shapes, thick outlines, pure Python stdlib rendering a 1024x1024 PNG.
